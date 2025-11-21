@@ -1,0 +1,65 @@
+.container{
+    background-color: blueviolet;
+    min-height: 75%;
+    width: 100%;
+    border: 2px black solid;
+    border-radius: 10px;
+
+}
+.lay1{
+    background-color: green;
+    min-height: 10%;
+    width: 85%;
+    border: 2px black solid;
+    border-radius: 10px;
+    text-align: right;
+}
+.lay2{
+    background-color: blue;
+    min-height: 10%;
+    width: 65%;
+    border: 2px black solid;
+    border-radius: 10px;
+    text-align: center;
+
+
+}
+.lay3{
+    background-color: palevioletred;
+    min-height: 10%;
+    width: 45%;
+    border: 2px black solid;
+    border-radius: 10px;
+    text-align: left;
+}
+.container1{
+    background-color: blueviolet;
+    max-height: 75%;
+    width: 100%;
+    border: 2px black solid;
+    border-radius: 10px;
+}
+.out1{
+    background-color: green;
+    max-height: 10%;
+    width: 85%;
+    border: 2px black solid;
+    text-align: right;
+    border-radius: 10px;
+}
+.out2{
+    background-color: blue;
+    max-height: 10%;
+    width: 65%;
+    border: 2px black solid;
+    text-align: center;
+    border-radius: 10px;
+}
+.out3{
+    background-color: palevioletred;
+    max-height: 10%;
+    width: 45%;
+    border: 2px black solid;
+    border-radius: 10px;
+}
+

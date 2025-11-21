@@ -1,0 +1,22 @@
+body{
+    background-color: gold;
+    color: blue;
+}
+h3{
+    display: none;
+}
+@media (max-width:500px) {
+    
+    h1{
+        
+        color: gold;
+        text-align: center;
+        text-decoration: underline;
+    }
+    h1{
+        display: none;
+    }
+    h3{
+        display: block;
+    }
+}

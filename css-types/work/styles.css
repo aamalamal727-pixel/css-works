@@ -1,0 +1,27 @@
+.text-luminar{
+    color: green;
+    background-color: pink;
+    text-align: center;
+}
+.text-para{
+    color: purple;
+    background-color: grey;
+
+}
+.text-welcome{
+    color: green;
+    background-color:palevioletred;
+    text-align: left;
+}
+.text-paragraph{
+    color: purple;
+    background-color: skyblue;
+}
+.text-lorem{
+    color: green;
+    background-color: palevioletred;
+}
+.text-parag{
+    color: purple;
+    background-color: skyblue;
+}

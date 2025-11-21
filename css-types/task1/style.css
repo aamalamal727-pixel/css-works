@@ -1,0 +1,21 @@
+.text-danger{
+    color: red;
+}
+.text-case{
+    color: orange;
+}
+.text-prepare{
+    color: blue;
+}
+.text-center{
+    text-align: center;
+}
+.text-right{
+    text-align: right;
+}
+.text-left{
+    text-align: left;
+}
+.text-decoration{
+    text-decoration: underline;
+}

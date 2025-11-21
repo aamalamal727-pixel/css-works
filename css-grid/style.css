@@ -1,0 +1,27 @@
+.grid-container{
+
+    width: 75%;
+    height: 400px;
+
+    background-color: yellowgreen;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    /* grid-column-gap: 5px; */
+    /* grid-row-gap: 5px; */
+    gap: 5px;
+
+    padding: 10px;
+}
+
+.grid-item{
+    /* background-color: violet; */
+    /* https://grabient.com/HQNhE4BpgFhBmaIDsJowIzOvC0BMArIUhvtKjBRgByQaw1TDwAMr0NM+QA?style=linearGradient&steps=3&angle=45 */
+
+background: linear-gradient(45deg, rgba(65, 89, 208, 1.000) 0.000%, rgba(200, 79, 192, 1.000) 50.000%, rgba(255, 205, 112, 1.000) 100.000%);
+    border: 1px solid white;
+}
+.content{
+    width: 100%;
+}

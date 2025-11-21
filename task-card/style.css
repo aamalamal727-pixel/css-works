@@ -1,0 +1,30 @@
+
+
+.id-card {
+  width: 400px;
+  height: 500px;
+  background: purple;
+  border: 5px solid black;
+  border-radius: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  color: white;
+  
+  
+}
+.profile-pic{
+  width: 150px;
+  height: 200px;
+ border: 5px white solid;
+ border-radius: 10px;
+}
+.right{
+  
+  text-align: left;
+  color: white;
+}
+
+
+
+

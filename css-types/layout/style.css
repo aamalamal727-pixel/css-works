@@ -1,0 +1,28 @@
+.container{
+    min-height: 75%;
+    width: 100%;
+    background-color: aqua;
+    border: 2px black solid;
+    text-align: center;
+}
+.child1{
+   height: 10%;
+   width: 100%;
+   background-color: purple;
+   border: 2px black solid;
+   text-align: center;
+}
+.child2{
+    height: 10%;
+    width: 75%;
+    background-color: yellow;
+    border: 2px black solid;
+    text-align: center;
+}
+.child3{
+    height: 10%;
+    width: 50%;
+    background-color: red;
+    border: 2px black solid;
+    text-align: center;
+}

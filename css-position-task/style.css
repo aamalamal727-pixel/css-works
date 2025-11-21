@@ -1,0 +1,116 @@
+body{
+    background-color: greenyellow;
+    min-height: 100vh;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    height: 300px;
+    width: 50%;
+    background-color: red;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.child1{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    top: 80%;
+    text-align: center;
+    color: white;
+}
+.child2{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    bottom: 80%;
+    text-align: center;
+    color: white;
+}
+.child3{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    left: 90%;
+    text-align: center;
+    color: white;
+}
+.child4{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    right: 90%;
+    text-align: center;
+    color: white;
+}
+.child5{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    bottom: 80%;
+    right: 90%;
+    text-align: center;
+    color: white;
+}
+.child6{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    top: 80%;
+    right: 90%;
+    text-align: center;
+    color: white;
+}
+.child7{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    top: 80%;
+    left: 90%;
+    text-align: center;
+    color: white;
+}
+.child8{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: black;
+    position:absolute ;
+    bottom: 80%;
+    left: 90%;
+    text-align: center;
+    color: white;
+}
+div h1{
+    text-align: center;
+}
